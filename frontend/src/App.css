@@ -1,0 +1,19 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #060f1e;
+  color: #fff;
+}
+
+button:hover {
+  opacity: 0.88;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0a1a35; }
+::-webkit-scrollbar-thumb { background: #BF5700; border-radius: 3px; }
